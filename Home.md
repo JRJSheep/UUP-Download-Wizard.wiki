@@ -1,1 +1,1 @@
-Welcome to the UUP-Download-Wizard wiki!
+Welcome to the UUP-Download-Wizard wiki! 欢迎使用 UUP-Download-Wizard Wiki！
